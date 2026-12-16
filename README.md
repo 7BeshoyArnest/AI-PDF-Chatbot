@@ -84,6 +84,8 @@ AI-PDF-Chatbot/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── sample_documents
+├── Demo_Video
 ├── .gitignore
 └── README.md
 ```
